@@ -1,3 +1,7 @@
+- [Airbnb](https://play.google.com/store/apps/details?id=com.airbnb.android)
+- [askfm](https://play.google.com/store/apps/details?id=com.askfm)
 - [Cookpad](https://play.google.com/store/apps/details?id=com.cookpad.android.activities)
 - [Mercari](https://play.google.com/store/apps/details?id=com.kouzoh.mercari)
+- [Monsterstrike](https://play.google.com/store/apps/details?id=jp.co.mixi.monsterstrike)
 - [Matchbook](https://play.google.com/store/apps/details?id=jp.co.recruit.mtl.matchbook.android&hl=en)
+- [kidsly](https://play.google.com/store/apps/details?id=jp.recruit.kidsly)
