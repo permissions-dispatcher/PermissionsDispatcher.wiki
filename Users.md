@@ -1,3 +1,5 @@
+More detail, please check [appbrain](http://www.appbrain.com/stats/libraries/details/permissions_dispatcher/permissionsdispatcher).
+
 - [Airbnb](https://play.google.com/store/apps/details?id=com.airbnb.android)
 - [askfm](https://play.google.com/store/apps/details?id=com.askfm)
 - [Cookpad](https://play.google.com/store/apps/details?id=com.cookpad.android.activities)
