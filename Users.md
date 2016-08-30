@@ -9,3 +9,4 @@ More detail, please check [appbrain](http://www.appbrain.com/stats/libraries/det
 - [Monsterstrike](https://play.google.com/store/apps/details?id=jp.co.mixi.monsterstrike)
 - [Matchbook](https://play.google.com/store/apps/details?id=jp.co.recruit.mtl.matchbook.android&hl=en)
 - [kidsly](https://play.google.com/store/apps/details?id=jp.recruit.kidsly)
+- [PAY SHOOT](https://play.google.com/store/apps/details?id=com.pishguy.androidapplication.shootpaymentservice)
